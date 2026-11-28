@@ -1,0 +1,169 @@
+{
+  "terms": [
+    {
+      "id": "ai",
+      "name": "Artificial intelligence (AI)",
+      "definition": "Software that performs tasks such as recognizing images, interpreting language, or generating content.",
+      "example": "A photo app recognizes the dogs in your pictures.",
+      "source": {
+        "title": "Google · Artificial intelligence",
+        "url": "https://developers.google.com/machine-learning/glossary#artificial-intelligence"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "genai",
+      "name": "Generative AI",
+      "definition": "AI that creates content using patterns learned from data.",
+      "example": "You ask for a picture of a tiny library on the moon.",
+      "source": {
+        "title": "Google · Generative AI Glossary",
+        "url": "https://docs.cloud.google.com/docs/generative-ai/glossary"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "model",
+      "name": "Model",
+      "definition": "The mathematical system that processes inputs to produce predictions or other outputs.",
+      "example": "One chat app can offer several models to choose from.",
+      "source": {
+        "title": "Google · Model",
+        "url": "https://developers.google.com/machine-learning/glossary#model"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "prompt",
+      "name": "Prompt",
+      "definition": "The request and material you give an AI model.",
+      "example": "“Suggest three rainy-day activities using things at home.”",
+      "source": {
+        "title": "Google · Generative AI Glossary",
+        "url": "https://docs.cloud.google.com/docs/generative-ai/glossary"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "context",
+      "name": "Context",
+      "definition": "Information available to the model that can help it respond to your request.",
+      "example": "You add: “Two adults, one child, and only an hour.”",
+      "source": {
+        "title": "Anthropic · Prompting best practices",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "output",
+      "name": "Output",
+      "definition": "The result an AI system returns, such as text, an image, or a prediction.",
+      "example": "The three activity suggestions returned by the AI are its output.",
+      "source": {
+        "title": "Google · Prediction and inference",
+        "url": "https://developers.google.com/machine-learning/glossary#prediction"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "llm",
+      "name": "Large language model (LLM)",
+      "definition": "A model trained on large amounts of language data to learn patterns used in processing and generating text.",
+      "example": "An LLM helps turn your rough notes into a birthday speech.",
+      "source": {
+        "title": "Google · Large language models",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "token",
+      "name": "Token",
+      "definition": "For text, a unit a model processes, such as a character, word fragment, word, or punctuation mark.",
+      "example": "A single long word may be split into several tokens.",
+      "source": {
+        "title": "Understanding and counting tokens",
+        "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "context-window",
+      "name": "Context window",
+      "definition": "The amount of information a language model can work with in one request, measured in tokens.",
+      "example": "Instructions, available chat history, supplied material, and the generated response use this space. Exact limits depend on the model.",
+      "source": {
+        "title": "Anthropic · Context windows",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "hallucination",
+      "name": "Hallucination",
+      "definition": "Generated information presented as factual even though it is false or unsupported by the relevant source.",
+      "example": "Asked to recommend a real novel, an AI supplies a made-up title as though it exists.",
+      "source": {
+        "title": "NIST · Confabulation and factual reliability",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "bias",
+      "name": "Bias",
+      "definition": "A systematic tendency that can unfairly favor people, groups, or viewpoints.",
+      "example": "A story generator repeatedly gives leadership roles to only one gender.",
+      "source": {
+        "title": "NIST · Harmful bias and homogenization",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=12"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "grounding",
+      "name": "Grounding",
+      "definition": "Connecting an AI response to information sources used to produce it.",
+      "example": "An answer about a museum uses its published visitor guide.",
+      "source": {
+        "title": "Google · Grounding overview",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/grounding/overview"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "definition": "Software carrying out defined steps automatically. Some automation uses AI.",
+      "example": "A timer turns your lights on at sunset without needing AI.",
+      "source": {
+        "title": "Google · Automation and AI",
+        "url": "https://cloud.google.com/discover/what-is-robotic-process-automation"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "augmentation",
+      "name": "Augmentation",
+      "definition": "Working with AI through back-and-forth collaboration, while contributing your own ideas and judgment.",
+      "example": "You and an AI revise a holiday itinerary together.",
+      "source": {
+        "title": "Anthropic · AI Fluency Terminology",
+        "url": "https://www-cdn.anthropic.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf"
+      },
+      "reviewed": "2026-09-29"
+    },
+    {
+      "id": "agent",
+      "name": "AI agent",
+      "definition": "An AI application that chooses steps and uses tools to work toward a goal.",
+      "example": "An agent checks permitted travel tools to compare train routes.",
+      "source": {
+        "title": "How agents use tools and feedback",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      "reviewed": "2026-09-29"
+    }
+  ]
+}

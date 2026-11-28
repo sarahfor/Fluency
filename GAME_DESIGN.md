@@ -1,6 +1,6 @@
 # Fluent game design notes
 
-Updated November 28, 2026. Fluent is an independent AI literacy prototype with five games. These are design references, not evidence that Fluent improves learning outcomes. See [Research references](RESEARCH_REFERENCES.md) for full citations.
+Updated November 28, 2026. Fluent is an independent AI literacy prototype with five games and a searchable Word Bank. These are design references, not evidence that Fluent improves learning outcomes. See [Research references](RESEARCH_REFERENCES.md) for full citations.
 
 ## What Duolingo documents
 
@@ -22,6 +22,8 @@ Updated November 28, 2026. Fluent is an independent AI literacy prototype with f
 **Speak, then what?** asks players to choose dictation, transcription, or voice conversation for three authored situations, then correct a simulated name error. It uses no microphone and sends no message. Its concept sources are [Wispr Flow](https://docs.wisprflow.ai/articles/2772472373-what-is-flow), [OpenAI's transcription guide](https://developers.openai.com/api/docs/guides/transcription), and [Google's Gemini Live guide](https://support.google.com/gemini/answer/15274899).
 
 ## Interaction rules
+
+Each game opens with a two-step quick guide the first time someone starts it on that browser. The guide appears before the game opens, so the logo timer has not started. Starting a game records that its guide was seen; closing the guide leaves it available next time. The games themselves retain their short instructions. The Word Bank and Sources pages have inline introductions without a start gate.
 
 1. Ask for one action before explaining the concept.
 2. Give immediate, specific feedback without penalizing a different choice.

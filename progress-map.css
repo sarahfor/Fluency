@@ -54,3 +54,8 @@
 .feedback:focus{outline:2px solid #80ae8e;outline-offset:3px}
 .practice-note{font-size:.82rem;color:var(--muted);line-height:1.6;margin:22px 0 0;max-width:650px}
 .source-card a{overflow-wrap:anywhere}
+.search-label{display:block;font-weight:700;font-size:.875rem;margin-bottom:9px}
+.wordbank-guide{display:flex;gap:12px;align-items:baseline;max-width:760px;margin:0 0 26px;padding:14px 17px;border:1px solid #d6e3fa;border-radius:13px;background:#f4f8ff;color:#496080;font-size:.9rem;line-height:1.5}
+.wordbank-guide strong{flex:none;color:#3155e7}
+.wordbank-review{color:var(--muted);font-size:.78rem;margin-top:22px}
+@media(max-width:600px){.wordbank-guide{display:block}.wordbank-guide strong{display:block;margin-bottom:3px}.site-header{gap:8px}.site-header .nav{flex-wrap:wrap;justify-content:flex-end}.site-header .nav button{white-space:nowrap}}
