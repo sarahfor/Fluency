@@ -1,6 +1,12 @@
 # Fluent research references
 
-Reviewed November 8, 2026. These references use author–date citations. The note after each citation states its role in Fluent. A cited source is not evidence that Fluent itself improves learning; that question requires evaluation with Fluent learners.
+Reviewed November 28, 2026. These references use author–date citations. The note after each citation states its role in Fluent. A cited source is not evidence that Fluent itself improves learning; that question requires evaluation with Fluent learners.
+
+## Language modeling and tokens
+
+- Google. (n.d.). *Introduction to large language models*. Machine Learning Crash Course. [https://developers.google.com/machine-learning/crash-course/llm/index](https://developers.google.com/machine-learning/crash-course/llm/index) — Explains language-model predictions and the historical next-word analogy. Supports the concept behind **Next Three**, not the authored example outputs.
+- Google. (n.d.). *N-gram*. Machine Learning Glossary. [https://developers.google.com/machine-learning/glossary#n-gram](https://developers.google.com/machine-learning/glossary#n-gram) — Describes an ordered word sequence and next-word prediction. The game uses a simplified count-and-backoff approach over authored sentences.
+- OpenAI. (n.d.). *Key concepts*. OpenAI API documentation. [https://developers.openai.com/api/docs/concepts](https://developers.openai.com/api/docs/concepts) — Explains token-based text processing. Supports the explanation that modern models may predict word pieces rather than whole words.
 
 ## AI literacy and interaction design
 

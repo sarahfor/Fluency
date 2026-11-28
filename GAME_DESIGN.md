@@ -1,6 +1,6 @@
 # Fluent game design notes
 
-Reviewed November 15, 2026. Fluent is an independent AI literacy prototype for the public. These are product-design references, not evidence that Fluent improves learning outcomes.
+Reviewed November 28, 2026. Fluent is an independent AI literacy prototype for the public. These are product-design references, not evidence that Fluent improves learning outcomes.
 
 For complete author–date citations and a clear distinction between research, product descriptions, and further reading, see [Research references](RESEARCH_REFERENCES.md).
 
@@ -12,7 +12,13 @@ For complete author–date citations and a clear distinction between research, p
 | Small steps with feedback | The [Duolingo Method](https://blog.duolingo.com/duolingo-teaching-method/) describes moving from simpler pattern recognition to harder application. | Each terminology lesson has three discovery challenges followed by five application questions. A wrong choice invites another attempt. |
 | Visible progress | [Duolingo 101](https://blog.duolingo.com/duolingo-101-how-to-learn-a-language-on-duolingo/) documents short lessons and visible progress. | Fluent marks games and lessons played on one path. There is no XP, streak, or daily goal in the interface. Mistakes do not cost hearts. |
 | Review rather than only accumulation | Duolingo's [Time Spent Learning Well](https://blog.duolingo.com/time-spent-learning-well/) article describes practice as part of progress. | Fluent has a missed-question practice queue. A completion mark records participation, not AI fluency or learning effectiveness. |
-| Varied exercise formats | Duolingo describes [matching, mistake review, and other practice types](https://blog.duolingo.com/ways-to-practice-in-duolingo/). | Fluent offers the four-move everyday path, logo and model matching, ten historical word-model pairings, scene choices, and application questions. |
+| Varied exercise formats | Duolingo describes [matching, mistake review, and other practice types](https://blog.duolingo.com/ways-to-practice-in-duolingo/). | Fluent offers the four-move everyday path, logo and model matching, a ten-level word prediction game, ten historical word-model pairings, scene choices, and application questions. |
+
+## Next Three
+
+Reviewed November 28, 2026. Ten levels move from choosing one familiar word to building three-word continuations. Later levels let the player switch a clue, such as *river bank* versus *savings bank*, before guessing. Each choice is compared with a tiny in-browser predictor that counts continuations following matching phrases in authored example sentences. When a phrase has no playable next-word match, it tries a shorter phrase, then counts words in the same blank across all examples. It chooses among the available tiles. The revealed count is a count in these authored examples, not an observed probability or output of a commercial model. The player's next choice uses the words they selected, so a different path can produce a different prediction. There is no penalty for taking a different path.
+
+[Google's introduction to language models](https://developers.google.com/machine-learning/crash-course/llm/index) supports the basic next-word and context analogy; [Google's glossary entry on n-grams](https://developers.google.com/machine-learning/glossary#n-gram) supports the simplified counting approach. [OpenAI's concepts guide](https://developers.openai.com/api/docs/concepts) explains that modern text models use tokens, which can be smaller than words. The player does not act as a tokenizer. The game does not implement a modern LLM or evaluate how closely the player predicts one.
 
 ## Try AI in everyday life
 
