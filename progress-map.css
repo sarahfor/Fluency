@@ -48,3 +48,9 @@
 @media(max-width:390px){.site-header .brand{font-size:1.2rem}.site-header .nav button{padding:7px;font-size:.7rem}.fluent-home .intro h1{font-size:1.9rem}}
 .game-source-links{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
 .game-source-links a{line-height:1.4;overflow-wrap:anywhere}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#main:focus,.lesson-body h1:focus{outline:none}
+.lesson-footer{position:sticky;bottom:0;z-index:2}
+.feedback:focus{outline:2px solid #80ae8e;outline-offset:3px}
+.practice-note{font-size:.82rem;color:var(--muted);line-height:1.6;margin:22px 0 0;max-width:650px}
+.source-card a{overflow-wrap:anywhere}
