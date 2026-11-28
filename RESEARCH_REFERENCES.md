@@ -1,6 +1,6 @@
 # Fluent research references
 
-Reviewed November 28, 2026. These references use author–date citations. The note after each citation states its role in Fluent. A cited source is not evidence that Fluent itself improves learning; that question requires evaluation with Fluent learners.
+Reviewed November 28, 2026. These references use author–date citations. Fluent currently presents five games: Know the logo, Know the model, Next Three, What did the model predict?, and Speak, then what? Some references below informed earlier prototypes or remain further reading. A cited source is not evidence that Fluent itself improves learning; that question requires evaluation with Fluent learners.
 
 ## Language modeling and tokens
 
